@@ -12,7 +12,12 @@
 !/README.md
 !/index.html
 !/script.js
+!/simulation.js
+!/chapters.js
+!/animations.js
+!/dom.js
 !/styles.css
+!/package.json
 !/public/
 /public/*
 !/public/favicon.svg
@@ -20,6 +25,8 @@
 !/tests/
 /tests/*
 !/tests/static-export.test.mjs
+!/tests/simulation.test.mjs
+!/tests/chapters.test.mjs
 
 # Never publish local, generated, secret, or editor files inside allowed folders.
 **/.DS_Store

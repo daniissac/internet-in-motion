@@ -54,7 +54,7 @@ The site is designed for first-time learners. Technical terms are introduced in 
 
 Internet behavior varies by device, network, protocol, location, cache state, and time. Values shown in the site are illustrative teaching examples rather than measurements. DNS answers can change, routes are not guaranteed to be symmetric, and browsers may reuse cached answers, files, or existing connections.
 
-The site is plain HTML, CSS, and JavaScript. It has no packages, framework, compilation step, runtime data service, or third-party browser asset. GitHub Pages publishes the source files directly.
+The site is plain HTML, CSS, and JavaScript. It has no packages, framework, compilation step, runtime data service, or third-party browser asset. Browser code is split into native ES modules (`script.js`, `simulation.js`, `chapters.js`, `animations.js`, and `dom.js`). GitHub Pages publishes the source files directly.
 
 Its light editorial interface follows the same compact reading system as Dani Issac's current portfolio: a 780 px reading column, system typography, white canvas, thin rules, blue links, and restrained left-rule feature blocks. The networking diagrams retain only the extra structure needed to make protocol behavior visible.
 
@@ -75,8 +75,12 @@ Open `http://localhost:8000`.
 The checks use Node.js's built-in test runner and install nothing:
 
 ```bash
-node --test tests/static-export.test.mjs
+node --test
 node --check script.js
+node --check simulation.js
+node --check chapters.js
+node --check animations.js
+node --check dom.js
 ```
 
 ## Contributing
